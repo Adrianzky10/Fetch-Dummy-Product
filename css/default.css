@@ -1,0 +1,83 @@
+:root {
+  /* ===== COLOR PALETTE ===== */
+  --clr-black: #0b0b0c; /* Luxury black */
+  --clr-black-soft: #1a1a1c; /* Slightly softer black */
+  --clr-gray-soft: #8d8d93; /* Soft gray for paragraph */
+  --clr-gray-lighter: #c5c5c8; /* Light gray (optional UI) */
+  --clr-white: #ffffff;
+
+  /* ===== TYPOGRAPHY ===== */
+  --ff-main: "Inter", "Bebas Neue", sans-serif;
+
+  /* Font sizes (fluid-friendly scale) */
+  --fs-logo: clamp(1.8rem, 3vw, 3rem); /* Logo */
+  --fs-section-title: clamp(1.6rem, 2.5vw, 2.4rem);
+  --fs-product-title: clamp(1.1rem, 1.8vw, 1.4rem);
+  --fs-product-desc: clamp(0.9rem, 1.3vw, 1rem);
+  --fs-body: 1rem;
+  --fs-small: 0.85rem;
+
+  /* ===== SPACING SYSTEM ===== */
+  --section-padding: 6rem 0;
+
+  /* ===== RADIUS & SHADOW ===== */
+  --radius: 10px;
+  --shadow-soft: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+p,
+span {
+  color: var(--clr-gray-soft);
+}
+
+h1 {
+  font-size: var(--fs-section-title);
+}
+h2 {
+  font-size: calc(var(--fs-section-title) - 0.3rem);
+}
+h3 {
+  font-size: var(--fs-product-title);
+}
+
+body {
+  font-family: var(--ff-main);
+  font-size: var(--fs-body);
+  color: var(--clr-black);
+}
+
+/* Container Layout */
+.main-container {
+  max-width: 1400px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: var(--fs-section-title);
+  text-align: center;
+  font-weight: 600;
+}
+.section-description {
+  font-size: 1rem;
+  text-align: center;
+  margin: 1rem auto 5rem;
+  width: 90%;
+  max-width: 40%;
+}
+
+.process-info {
+  margin: 0 auto;
+  text-align: center;
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ÀStore</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/modal.css" />
+    <link rel="stylesheet" href="./css/default.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <nav class="nav main-container">
+        <a href="#" class="logo">iStore.</a>
+        <ul class="nav-menu">
+          <li class="nav-list">
+            <a href="#" class="nav-link">Home</a>
+          </li>
+          <li class="nav-list">
+            <a href="#category" class="nav-link">Kategori</a>
+          </li>
+          <li class="nav-list">
+            <a href="#product" class="nav-link">Produk</a>
+          </li>
+          <li class="nav-list">
+            <a href="#about" class="nav-link">Tentang</a>
+          </li>
+        </ul>
+
+        <div class="nav-right">
+          <a href="#" class="account">
+            <i class="fa-regular fa-user"></i>
+            <span>Account</span>
+          </a>
+          <div class="bar-wrapper">
+            <i class="fa-solid fa-bars bar"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Header and Navigation End -->
+
+    <!-- Hero Start -->
+    <section class="hero">
+      <div class="main-container">
+        <div class="hero-content">
+          <h1 data-aos="fade-up" data-aos-duration="2000">
+            Selamat Datang di iStore <i class="fa-solid fa-cart-shopping"></i>
+          </h1>
+          <p data-aos="fade-up" data-aos-duration="2500">
+            Temukan barang yang anda mau, hanya di iStore
+          </p>
+          <a
+            data-aos="fade-up"
+            data-aos-duration="3000"
+            href="#product"
+            class="hero-btn"
+          >
+            <i class="fa-solid fa-cart-shopping"></i>
+            Belanja Sekarang</a
+          >
+        </div>
+      </div>
+      <!-- Blur Circle Elements -->
+      <div class="blur-circle blur-top-right"></div>
+      <div class="blur-circle blur-bottom-left"></div>
+    </section>
+    <!-- Hero End -->
+
+    <!-- Category Start-->
+    <section id="category" class="category">
+      <h2 class="section-title">Kategori Produk</h2>
+      <p class="section-description">
+        Berikut merupakan koleksi dari ADStore, mulai dari alat kecantikan,
+        kebutuhan sehari-hari, furniture dan setiap hari akan akan ada produk
+        baru.
+      </p>
+      <div class="main-container">
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>📱 Elektronik</h2>
+          <p>
+            Temukan berbagai produk elektronik seperti smartphone, laptop, dan
+            gadget modern lainnya yang dirancang untuk memudahkan aktivitasmu
+            setiap hari.
+          </p>
+        </div>
+
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>🎧 Accessories</h2>
+          <p>
+            Koleksi aksesori keren mulai dari jam tangan, sunglasses, hingga
+            mobile accessories untuk melengkapi gaya dan kebutuhan teknologimu.
+          </p>
+        </div>
+
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>🍎 Makanan</h2>
+          <p>
+            Kategori groceries menyediakan bahan makanan segar, produk dapur,
+            serta kebutuhan harian keluarga yang lengkap dan berkualitas.
+          </p>
+        </div>
+
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>🏍️ Otomotif</h2>
+          <p>
+            Produk otomotif mulai dari aksesoris motor, sparepart, hingga
+            perlengkapan berkendara untuk mendukung mobilitasmu dengan aman dan
+            nyaman.
+          </p>
+        </div>
+
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>🏡 Home Decoration</h2>
+          <p>
+            Percantik rumahmu dengan rangkaian dekorasi rumah modern—mulai dari
+            lampu, pajangan, hingga perabot kecil untuk menciptakan suasana yang
+            lebih estetik.
+          </p>
+        </div>
+
+        <div
+          class="category-card"
+          data-aos="fade-up"
+          data-aos-anchor-placement="top-bottom"
+        >
+          <h2>👗 Style</h2>
+          <p>
+            Temukan berbagai pilihan fashion seperti pakaian wanita, pakaian
+            pria, tas, sepatu, dan aksesoris untuk mendukung gaya sehari-hari.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Category End-->
+
+    <!-- Product Start-->
+    <section id="product" class="product">
+      <h2 class="section-title">Produk Kami</h2>
+      <p class="section-description">
+        Temukan berbagai pilihan produk terbaik yang telah kami kurasi khusus
+        untuk memenuhi kebutuhanmu. Mulai dari barang sehari-hari hingga produk
+        premium, semuanya tersedia dengan kualitas terjamin dan harga yang ramah
+        di kantong. Belanja lebih mudah, cepat, dan menyenangkan hanya di sini.
+      </p>
+      <div class="main-container">
+        <div class="search-wrapper">
+          <h3>Produk Terjual</h3>
+          <form id="searchForm">
+            <input
+              type="search"
+              name="query"
+              id="searchProduct"
+              placeholder="search..."
+            />
+          </form>
+        </div>
+        <div class="filter-wrapper">
+          <select name="category" id="filterProduct">
+            <option value="">-- Pilih Kategori --</option>
+            <option value="beauty">Beauty</option>
+            <option value="fragrances">Fragrances</option>
+            <option value="furniture">Furniture</option>
+            <option value="groceries">Groceries</option>
+            <option value="home-decoration">Home Decoration</option>
+            <option value="kitchen-accessories">Kitchen Accessories</option>
+            <option value="laptops">Laptops</option>
+            <option value="mens-shirts">Men's Shirts</option>
+            <option value="mens-shoes">Men's Shoes</option>
+            <option value="mens-watches">Men's Watches</option>
+            <option value="mobile-accessories">Mobile Accessories</option>
+            <option value="motorcycle">Motorcycle</option>
+            <option value="skin-care">Skin Care</option>
+            <option value="smartphones">Smartphones</option>
+            <option value="sports-accessories">Sports Accessories</option>
+            <option value="sunglasses">Sunglasses</option>
+            <option value="tablets">Tablets</option>
+            <option value="tops">Tops</option>
+            <option value="vehicle">Vehicle</option>
+            <option value="womens-bags">Women's Bags</option>
+            <option value="womens-dresses">Women's Dresses</option>
+            <option value="womens-jewellery">Women's Jewellery</option>
+            <option value="womens-shoes">Women's Shoes</option>
+            <option value="womens-watches">Women's Watches</option>
+          </select>
+          <select name="filterPrice" id="filterPrice">
+            <option value="">-- Filter Harga --</option>
+            <option value="terendah">Harga Terendah</option>
+            <option value="tertinggi">Harga Tertinggi</option>
+          </select>
+        </div>
+        <div class="product-grid">
+          <!-- Produk akan di fetch disini -->
+        </div>
+        <div class="btn-show-more-wrapper">
+          <button id="showMoreBtn" class="show-more-btn">
+            Tampilkan Lebih Banyak
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Category End-->
+
+    <!-- Footer Start -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo -->
+        <div class="footer-logo">
+          <h2>iStore</h2>
+          <p>Toko online sederhana dan terpercaya.</p>
+        </div>
+
+        <!-- Navigation -->
+        <ul class="footer-nav">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 iStore made by Adrian Dwi. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- PRODUCT DETAIL MODAL -->
+    <div id="productModal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <img id="modalImage" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+
+        <div class="modal-info">
+          <p><strong>Rating:</strong> ★ <span id="modalRating"></span></p>
+          <p><strong>Price:</strong> $<span id="modalPrice"></span></p>
+        </div>
+
+        <button class="buy-btn modal-buy-btn">Beli Sekarang</button>
+      </div>
+    </div>
+
+    <script src="./js/dom.js"></script>
+    <script src="./js/fetch.js"></script>
+    <script src="./js/filter.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script
+      src="https://kit.fontawesome.com/d338050f88.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

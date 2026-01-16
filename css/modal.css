@@ -1,0 +1,120 @@
+/* BACKDROP */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(7px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* MODAL BOX */
+.modal-content {
+  width: 90%;
+  max-width: 480px;
+  background: rgba(20, 25, 40, 0.1);
+  border-radius: 22px;
+  padding: 2rem;
+  color: #fff;
+  position: relative;
+  animation: fadeUp 0.35s ease;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* CLOSE BUTTON */
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  font-size: 25px;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.close-modal:hover {
+  color: #ff4f4f;
+}
+
+/* PRODUCT IMAGE */
+.modal-content img {
+  width: 230px;
+  height: 230px;
+  object-fit: contain;
+  display: block;
+  margin: 10px auto 20px auto;
+  border-radius: 15px;
+}
+
+/* TITLE */
+#modalTitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* DESCRIPTION */
+#modalDesc {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* RATING & PRICE */
+.modal-info {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 18px;
+  border-radius: 15px;
+  margin-bottom: 1.5rem;
+}
+
+.modal-info p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* BUY BUTTON */
+.modal-buy-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 15px;
+  background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.modal-buy-btn:hover {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+}
